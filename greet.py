@@ -12,3 +12,7 @@ def shout(name):
 
 def whisper(name):
     return greet(name).lower()
+
+
+def wave(name):
+    return f"{greet(name)} 👋"
