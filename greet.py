@@ -8,3 +8,7 @@ def farewell(name):
 
 def shout(name):
     return greet(name).upper()
+
+
+def whisper(name):
+    return greet(name).lower()
