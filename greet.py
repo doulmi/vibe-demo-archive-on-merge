@@ -16,3 +16,7 @@ def whisper(name):
 
 def wave(name):
     return f"{greet(name)} 👋"
+
+
+def cheer(name):
+    return f"{greet(name)}!!!"
