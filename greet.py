@@ -20,3 +20,7 @@ def wave(name):
 
 def cheer(name):
     return f"{greet(name)}!!!"
+
+
+def hype(name):
+    return f"{shout(name)} 🎉"
