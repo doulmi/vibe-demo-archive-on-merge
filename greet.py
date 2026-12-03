@@ -24,3 +24,7 @@ def cheer(name):
 
 def hype(name):
     return f"{shout(name)} 🎉"
+
+
+def wink(name):
+    return f"{greet(name)} 😉"
