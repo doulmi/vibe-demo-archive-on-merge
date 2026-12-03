@@ -32,3 +32,7 @@ def wink(name):
 
 def bow(name):
     return f"*bows* {greet(name)}"
+
+
+def salute(name):
+    return f"o7 {greet(name)}"
