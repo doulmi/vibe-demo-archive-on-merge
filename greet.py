@@ -28,3 +28,7 @@ def hype(name):
 
 def wink(name):
     return f"{greet(name)} 😉"
+
+
+def bow(name):
+    return f"*bows* {greet(name)}"
