@@ -36,3 +36,7 @@ def bow(name):
 
 def salute(name):
     return f"o7 {greet(name)}"
+
+
+def clap(name):
+    return f"{greet(name)} 👏"
